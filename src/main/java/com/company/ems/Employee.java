@@ -3,7 +3,7 @@ package com.company.ems;
 public class Employee {
     private static final double BONUS_THRESHOLD = 100_000;
     private static final double LOWER_BONUS_RATE = 0.10;
-    private static final double HIGHER_BONUS_RATE = 0.15;
+    private static final double HIGHER_BONUS_RATE = 0.12;
 
     private final String name;
     private final double monthlySalary;
